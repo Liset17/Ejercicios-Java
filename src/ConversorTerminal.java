@@ -2,7 +2,7 @@ import java.util.InputMismatchException ;//Se importa la su clase
 
 import java.util.Scanner;
 
-public class clase23 {
+public class ConversorTerminal {
     public static void main(String[] args) {
         Scanner variableScanner = new Scanner(System.in);
         System.out.println("Introduce un numero");

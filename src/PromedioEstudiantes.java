@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class newClass {
+public class PromedioEstudiantes {
     public static void main(String[] args) {
         Scanner nota= new Scanner(System.in);
 
